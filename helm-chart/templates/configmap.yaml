@@ -8,3 +8,7 @@ data:
   DB_USERNAME: {{ .Values.postgres.user | quote }}
   DB_PASSWORD: {{ .Values.postgres.password | quote }}
   DB_DATABASE: {{ .Values.postgres.db | quote }}
+
+  # configmap.yaml 파일은 환경변수 설정 파일임. 
+  # 애플리케이션이 실행될 때 필요한 설정 값(DB주소, 포트 등)을 저장하는 보관함임. 
+  # 쿠버네티스 내부에서는 서비스 이름을 도메인 주소처럼 사용해서 서비스에 접근할 수 있음. 

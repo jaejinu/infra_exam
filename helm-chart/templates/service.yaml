@@ -14,3 +14,9 @@ spec:
       {{- if eq .Values.service.type "NodePort" }}
       nodePort: 30001                     # 내 컴퓨터에서 접속할 때 사용할 포트
       {{- end }}
+
+
+# Pod(컨테이너)는 언제든 죽고 새로 생성될 수 있어 IP가 계속 바뀜. Service는 고정된 주소를 제공함. 
+# type : nodePort 외부에서 접근할 수 있도록 포트를 개방함. 
+# ports : 서비스가 노출하는 포트와 컨테이너 안에서 실제 실행 중인 포트를 매핑함. 
+# nodePort : 내 컴퓨터에서 접속할 때 사용할 포트를 개방함. 

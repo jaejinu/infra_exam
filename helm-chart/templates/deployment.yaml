@@ -30,3 +30,10 @@ spec:
             httpGet:
               path: /api
               port: 3000
+
+
+# 실제 컨테이너를 어떻게, 몇 개 띄울 것인지 정의하는 곳임. 
+# replicas : 앱을 몇 개 띄울지 결정
+# envFrom : confimap.yaml 에 정의된 모든 값을 이 컨테이너의 환경 변수로 주입함. 
+# livenessProbe : 앱이 살아있는지 체크함. 실패하면 컨테이너를 강제로 껏다 킴.
+# readinessProbe : 앱이 손님을 받을 준비가 되어 있는지 체크함. 준비가 안되면 트래픽을 보내지 않음. 

@@ -3,3 +3,6 @@ name: nest-app-chart
 description: NestJS + PostgreSQL Helm Chart
 version: 0.1.0
 appVersion: "1.0.0"
+
+
+# 이 패키지의 이름 설명 버전 등 정의하는 것임
