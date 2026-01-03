@@ -1,0 +1,18 @@
+replicaCount: 1
+
+# helm-chart/values.yaml
+image:
+  repository: infra_exam-app
+  tag: "latest"
+  # 이 부분이 Always이면 로컬 이미지가 있어도 무시하고 다운로드하려 합니다.
+  pullPolicy: IfNotPresent
+
+service:
+  type: NodePort
+  port: 3000
+
+postgres:
+  user: "user"
+  password: "password"
+  db: "nestjs_db"
+  port: 5432
